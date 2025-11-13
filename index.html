@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+  <title>Student Grade Calculator</title>
+
+  <style>
+    body {
+      font-family: 'Stack Sans Text', sans-serif;
+      background-color: #B3B7BA;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      margin: 0;
+      padding: 40px 0;
+    }
+
+    .card {
+      background-color: #eef3f7;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0px 6px 15px #faf4ee;
+      text-align: center;
+      width: 600px;
+      border: 3px solid #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      width: 80%;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #567C8D;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      background-color: #213a45;
+    }
+
+    #student_info, #summary, #output {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #567C8D;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card"> <!-- this is for a neat look so it can grouo everything-->
+    <h1>Student Grade Calculator</h1>
+    <input type="text" id="first_name" placeholder="First Name">
+    <input type="text" id="last_name" placeholder="Last Name">
+  </div>
+
+  <div class="card"> <!-- all inputs here is where the user will place their info and pyscript will grab it-->
+    <input type="number" id="science" placeholder="Science">
+    <input type="number" id="math" placeholder="Math">
+    <input type="number" id="english" placeholder="English">
+    <input type="number" id="filipino" placeholder="Filipino">
+    <input type="number" id="ict" placeholder="ICT">
+    <input type="number" id="pe" placeholder="PE">
+    <button py-click="general_weighted_average">Calculate GWA</button> <!-- this button will make pyscript start-->
+    <div id="student_info"></div>
+    <div id="summary"></div>
+    <div id="output"></div>
+  </div>
+<script type="py" src="main.py"></script>
+</body>
+</html>
